@@ -95,16 +95,19 @@
 
 
     <section class="card" id="vi">
-      <p class="meta">Cập nhật ngày 20/12/2026</p>
-      <p>Chính sách này áp dụng cho <strong>Đuổi Hình Bắt Chữ: 2000 Câu Đố</strong> do <strong>TMQ DEV</strong> phát triển, mã ứng dụng <code>com.tmq.batchu2000</code>.</p>
+      <p class="meta">Cập nhật ngày 23/12/2026</p>
+      <p>Chính sách này áp dụng cho <strong>Đuổi Hình Bắt Chữ: 2000 Câu Đố</strong> do <strong>TMQ DEV</strong> phát triển, mã ứng dụng <code>com.tmq.batchu2000</code>. Tên hiển thị trên thiết bị là <strong>Bắt Chữ Vui</strong>.</p>
       <p>Bạn có thể chơi mà không cần tạo tài khoản. Game tính hạng từ số sao trên thiết bị. Game không công bố điểm của bạn và không đồng bộ tiến độ lên máy chủ của TMQ DEV.</p>
 
       <h2>1. Dữ liệu trên thiết bị</h2>
       <p>Để bạn tiếp tục chơi, game lưu màn đang chơi, các câu đã giải, số sao, xu, chuỗi điểm danh và trạng thái nhận thưởng. Game cũng lưu cài đặt âm thanh, rung, lời nhắc, thời điểm hiện quảng cáo toàn màn hình gần nhất và thông tin cần thiết để ghi nhận giao dịch.</p>
       <p>Nếu bạn bật nhắc chơi, game dùng múi giờ của thiết bị và giờ bạn chọn để lên lịch thông báo ngay trên máy. Bạn có thể tắt trong Cài đặt của game hoặc trong cài đặt thông báo của thiết bị. Game kiểm tra trạng thái kết nối mạng khi cần chia sẻ hoặc mời đánh giá.</p>
+      <p>Khi bạn chọn xem quảng cáo nhận thưởng, game kiểm tra kết nối để báo nếu bạn đang ngoại tuyến. Khi có mạng, game có thể gửi yêu cầu HTTPS đến <code>connectivitycheck.gstatic.com</code> của Google. Google nhận địa chỉ IP và thông tin kỹ thuật của yêu cầu. Game không đính kèm tiến độ, đáp án hay mã giao dịch vào yêu cầu này. Bạn vẫn có thể giải đố khi không có Internet.</p>
 
       <h2>2. Quảng cáo và dữ liệu gửi cho Google</h2>
       <p>Game tích hợp Google AdMob để hiển thị quảng cáo biểu ngữ, quảng cáo xen kẽ và quảng cáo có thưởng. Khi SDK quảng cáo hoạt động, Google có thể tự động thu thập và chia sẻ dữ liệu để phân phối, đo lường quảng cáo, phân tích hiệu suất và phòng chống gian lận.</p>
+      <p>Bản dành cho người chơi từ 13 tuổi trên Google Play không hỏi tuổi, nhóm tuổi hay ngày sinh và không dùng lựa chọn tuổi từ bản thử nghiệm trước. Game yêu cầu quảng cáo không cá nhân hóa với chế độ bảo vệ thanh thiếu niên và giới hạn nội dung quảng cáo ở mức PG cho mọi người chơi trên bản này.</p>
+      <p>Game dùng nền tảng quản lý sự đồng ý của Google (UMP) để kiểm tra và hiển thị các lựa chọn về quyền riêng tư khi cần. Khi có mục “Tùy chọn quyền riêng tư” trong Cài đặt, bạn có thể mở lại để xem hoặc thay đổi lựa chọn. Việc từ chối quảng cáo cá nhân hóa không nhất thiết ngăn mọi hoạt động xử lý dữ liệu để hiển thị quảng cáo hoặc chống gian lận.</p>
       <ul>
         <li>Địa chỉ IP, có thể dùng để ước tính khu vực địa lý.</li>
         <li>Hoạt động như mở ứng dụng, chạm và xem video.</li>
@@ -114,7 +117,7 @@
       <p>Google mã hóa dữ liệu của SDK quảng cáo khi truyền qua mạng bằng TLS. Bạn có thể quản lý mã quảng cáo trong cài đặt quyền riêng tư của thiết bị. Xem <a href="https://policies.google.com/technologies/partner-sites?hl=vi">cách Google xử lý dữ liệu từ ứng dụng đối tác</a> và <a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a>.</p>
 
       <h2>3. Mua hàng</h2>
-      <p>Google Play hoặc App Store xử lý thanh toán. Game nhận mã sản phẩm, trạng thái và thông tin giao dịch để cấp xu hoặc gỡ quảng cáo. Game lưu trên máy trạng thái gỡ quảng cáo và tối đa 100 mã giao dịch xu gần nhất để tránh cộng trùng. TMQ DEV không nhận số thẻ hay mã bảo mật thẻ của bạn.</p>
+      <p>Google Play hoặc App Store xử lý thanh toán. Game nhận mã sản phẩm, trạng thái và thông tin giao dịch để cấp xu hoặc gỡ quảng cáo. Game lưu trên máy trạng thái gỡ quảng cáo và mã băm SHA-256 tạo từ mã giao dịch mua xu để tránh cộng xu hai lần cho cùng một giao dịch. TMQ DEV không nhận số thẻ hay mã bảo mật thẻ của bạn.</p>
 
       <h2>4. Chia sẻ và đánh giá</h2>
       <p>Khi bạn chọn chia sẻ, game chuyển lời mời và liên kết tải game đến bảng chia sẻ của hệ điều hành. Bạn chọn ứng dụng và người nhận. Game không đọc danh bạ. Game có thể nhận trạng thái thao tác chia sẻ để cấp thưởng.</p>
@@ -132,16 +135,19 @@
 
     <section class="card" id="en" lang="en">
       <h2>Privacy Policy</h2>
-      <p class="meta">Updated December 20, 2026</p>
-      <p>This policy covers <strong>Đuổi Hình Bắt Chữ: 2000 Câu Đố</strong> by <strong>TMQ DEV</strong>, package <code>com.tmq.batchu2000</code>.</p>
+      <p class="meta">Updated December 23, 2026</p>
+      <p>This policy covers <strong>Đuổi Hình Bắt Chữ: 2000 Câu Đố</strong> by <strong>TMQ DEV</strong>, package <code>com.tmq.batchu2000</code>. Its name on your device is <strong>Bắt Chữ Vui</strong>.</p>
       <p>You can play without creating an account. The game calculates your rank from stars on your device. It does not publish your score or sync progress to a TMQ DEV server.</p>
 
       <h2>1. Data on your device</h2>
       <p>The game saves your current level, completed puzzles, stars, coins, daily check-in streak and reward status so you can resume play. It also stores sound, vibration and reminder settings, the last full-screen ad time and purchase records needed to deliver items.</p>
       <p>If you enable reminders, the game schedules notifications locally using your device time zone and chosen time. You can disable reminders in the game or device settings. The game checks network connectivity for sharing and review prompts.</p>
+      <p>When you choose to watch a rewarded ad, the game checks connectivity to notify you if you are offline. If a network is available, it may send an HTTPS request to <code>connectivitycheck.gstatic.com</code>, a Google service. Google receives your IP address and technical request information. The game does not attach your progress, answers or transaction identifiers to this request. You can still solve puzzles offline.</p>
 
       <h2>2. Advertising and data sent to Google</h2>
       <p>The game uses Google AdMob for banner, interstitial and rewarded ads. The ads SDK may automatically collect and share data for ad delivery and measurement, analytics and fraud prevention.</p>
+      <p>The Google Play release for players aged 13 and over does not ask for age, age group or date of birth or use age selections saved by earlier test versions. It requests non-personalized ads with teen treatment and a maximum ad content rating of PG for everyone using this release.</p>
+      <p>The game uses Google’s User Messaging Platform (UMP) to check and display privacy choices where required. When Privacy options is available in Settings, you can reopen it to review or change your choices. Declining personalized ads may still allow some processing for ad delivery or fraud prevention.</p>
       <ul>
         <li>IP address, which may indicate your approximate location.</li>
         <li>Interactions such as app launches, taps and video views.</li>
@@ -151,7 +157,7 @@
       <p>Google encrypts ads SDK data in transit using TLS. You can manage your advertising ID in your device privacy settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
 
       <h2>3. Purchases</h2>
-      <p>Google Play or the App Store handles payments. The game receives product IDs, purchase status and transaction details to deliver coins or remove ads. It stores ad removal status and up to 100 recent coin purchase IDs locally to prevent duplicate delivery. TMQ DEV does not receive your card number or security code.</p>
+      <p>Google Play or the App Store handles payments. The game receives product IDs, purchase status and transaction details to deliver coins or remove ads. It stores ad removal status and SHA-256 hashes of coin transaction identifiers locally to prevent duplicate delivery. TMQ DEV does not receive your card number or security code.</p>
 
       <h2>4. Sharing and reviews</h2>
       <p>When you share, the game sends an invitation and download link to the system share sheet. You choose the app and recipient. The game does not access your contacts. It may receive the sharing status to award coins.</p>
